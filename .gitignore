@@ -1,0 +1,14 @@
+# Compiled binaries
+*.out
+a.out
+lexer
+capital
+calc
+
+# Flex/Bison generated files
+lex.yy.c
+*.tab.c
+*.tab.h
+
+# Object files
+*.o
